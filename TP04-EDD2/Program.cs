@@ -1,0 +1,12 @@
+﻿using TP04_EDD2.Views;
+
+namespace TP04_EDD2
+{
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            new Menu().Init();
+        }
+    }
+}
